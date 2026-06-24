@@ -11,7 +11,6 @@ import BottomNav from './Components/Common/BottomNav/BottomNav';
 import Header from './Components/Common/Header/Header';
 import Footer from './Components/Common/Footer/Footer';
 import Account from './Pages/Account';
-import Wishlist from './Pages/WishList';
 import Cart from './Pages/Cart';
 import "./App.css"
 
@@ -30,7 +29,6 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/faq" element={<Faq />} />
         <Route path="/account" element={<Account/>} />
-        <Route path="/wishlist" element={<Wishlist/>} />
         <Route path="/cart" element={<Cart/>} />
 
 
